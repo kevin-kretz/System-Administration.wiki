@@ -1,4 +1,3 @@
-# Domains
 ## Domain Controllers
 ### Setup
 #### DC01
