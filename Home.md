@@ -1,3 +1,1 @@
-# System Administration
-
-
+These are notes I have taken along projects.
