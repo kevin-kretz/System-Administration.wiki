@@ -31,9 +31,18 @@ jounralctl -xe | grep -i reject
 5. Find the DPT (destination port)
 
 ### Add exception to firewall
-1. Add exception to firewall `sudo firewall-cmd --permanent --add-port=80/tcp`
-1. Reload firewall `sudo systemctl restart firewalld`
-1. Verify rules `sudo firewall-cmd --list-all`
+1. Add exception to firewall
+```
+sudo firewall-cmd --permanent --add-port=80/tcp
+```
+2. Reload firewall
+```
+sudo systemctl restart firewalld
+```
+3. Verify rules
+```
+sudo firewall-cmd --list-all
+```
 
 ### Service Profiles
 1. Search for existing profiles 
