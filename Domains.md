@@ -2,7 +2,12 @@
 ### Setup
 #### DC01
 1. Install Windows Server
-1. Set Static IP address
+1. Change network adapter properties
+   1. Set static IPv4
+   1. Default gateway points to router
+   1. Primary DNS point to DC02 IP
+   1. Alternate DNS should be set to loopback `127.0.0.1`
+   1. Disable IPv6
 1. Rename PC
 1. Add "Active Directory Domain Services" (Server Roles)
 1. Promote to Primary Domain Controller
@@ -13,7 +18,9 @@
 1. Rename PC
 1. Change network adapter properties
    1. Set static IPv4
-   1. Default Gateway and DNS server point to DC01 IP (Leave Backup DNS empty)
+   1. Default gateway points to router
+   1. Primary DNS point to DC01 IP
+   1. Alternate DNS should be set to loopback `127.0.0.1`
    1. Disable IPv6
 1. Join the domain
 1. Install "Active Directory Domain Services"
@@ -21,10 +28,6 @@
   a. add to existing domain
   a. copy settings from DC01
   *This should automatically configure failover settings if done correctly.*
-
-### DNS Settings
-If the only domain controller on the domain (not recommended), Primary DNS should be set to `127.0.0.1`
-In joining a domain with at least one other domain controller, Primary DNS should be set to the IP address of the other domain controller, and use the loopback address `127.0.0.1` as the Alternate DNS setting.
 
 ### Determine Primary / Failover status
 1. Open `Active Directory Users and Computers`
