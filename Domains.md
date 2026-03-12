@@ -8,7 +8,7 @@
 1. Promote to Primary Domain Controller
 
 ### DC02
-*Note: If setting up in VM, don't clone DC01. It will throws a set up error*
+*Note: If setting up in VM, don't clone DC01. It will throw a set up error*
 1. Install Windows Server
 1. Rename PC
 1. Change network adapter properties
