@@ -1,4 +1,4 @@
-## All local accounts locked for a machine
+## Can't log into any local accounts on a server
 1. Mount Windows.iso to computer
 1. Repair Computer
 1. Troubleshooting
