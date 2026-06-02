@@ -1,1 +1,1 @@
-[Domains](https://github.com/kevin-kretz/System-Administration/wiki/)
+[Domains](https://github.com/kevin-kretz/System-Administration/wiki/Domains)
