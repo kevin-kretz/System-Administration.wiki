@@ -12,7 +12,7 @@
 1. Add "Active Directory Domain Services" (Server Roles)
 1. Promote to Primary Domain Controller
 
-### DC02
+##### DC02
 *Note: If setting up in VM, don't clone DC01. It will throw a set up error*
 1. Install Windows Server
 1. Rename PC
