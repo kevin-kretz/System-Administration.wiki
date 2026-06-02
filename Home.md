@@ -1,1 +1,1 @@
-These are notes I have taken along projects.
+Random Sys Admin notes.
