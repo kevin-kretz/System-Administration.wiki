@@ -87,13 +87,13 @@
   a. copy settings from DC01
   *This should automatically configure failover settings if done correctly.*
 
+#### Join Domain
+1. Change network adapter properties to have Default Gateway and DNS server point to DC01 IP  (Leave Backup DNS empty)
+1. Join domain
+
 ### Determine Primary / Failover status
 1. Open `Active Directory Users and Computers`
 2. Right click `[Domain Name]` > `Ooperations Masters...`
-
-### Join Domain
-1. Change network adapter properties to have Default Gateway and DNS server point to DC01 IP  (Leave Backup DNS empty)
-1. Join domain
 
 
 
