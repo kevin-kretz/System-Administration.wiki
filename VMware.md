@@ -1,6 +1,5 @@
-# VMWare Structure
-There are two primary components in VMWare: ESXi, and VCenter Sever
 ## ESXi
-ESXi is type 1 hypervisor, similar to and operating system, that is installed on a bare bone server.
-## V-Center
-This is the software used to easily manage all VM resources, storage, etc.
+ESXi is type 1 hypervisor, similar to an operating system, that is installed on a bare metal server. You can manage VMs and set up virtual standard switches to manage the networking across the VMs.
+
+## V-Center 
+GUI to logically combine all ESXi hosts. You can transfer VMs across hosts, combine virtual networks together and share storage and compute power of hosts.
