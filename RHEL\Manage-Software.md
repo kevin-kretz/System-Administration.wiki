@@ -1,4 +1,4 @@
-## Configure access to RPM repositories
+# Configure access to RPM repositories
 ``` bash
 # Register with RedHat
 sudo subscription-manager register --username <your-username> --password <your-password> --auto-attach
@@ -10,7 +10,7 @@ sudo subscription-manager repos --enable {repo_name}
 sudo dnf install https://fedoraproject.org
 ```
 
-## Create a local/custom repository
+# Create a local/custom repository
 ``` bash
 # create a new .repo file
 sudo vi /etc/yum.repos.d/my-local-repo.repo
@@ -43,5 +43,5 @@ rpm -e {package_name}
 # -e = erase
 ```
 
-## Configure access to Flatpak repositories
-## Install and remove Flatpak software packages
+# Configure access to Flatpak repositories
+# Install and remove Flatpak software packages
