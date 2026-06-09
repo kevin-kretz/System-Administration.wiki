@@ -1,3 +1,28 @@
+## Essential Tools
+### Use input-output redirection (>, >>, |, 2>, etc.)
+``` bash
+ls > ls_output.txt # takes the output of ls and redirects them to the file ls_output.txt (Creates a new file if it doesn't exist, overwrites the file if it does exist.)
+ls >> ls_output.txt # takes the output of ls and appends them to the bottom of ls_output.txt
+ls /etc 1> ~/etc_contents.txt # takes the standard output (data stream 1) and stores it in a file etc_contents.txt
+ls /etc 2> /dev/null # takes any errors (data stream 2) and outputs them to the location /dev/null (devices/null). This data is essentially not stored anywhere
+cat ls_output.txt | grep "example" # Takes the output of the left command, and feeds it as the input for the second command.
+wc -l < output.txt # output.txt is used as the input for the wc -l command
+```
+
+### Use grep and regular expressions to analyze text
+``` bash
+cat ls_output.txt | grep "example" # takes the output of cat ls_output.txt and searches for the keyword "example"
+
+... | grep t[ah]i # searches for anything that matches tai or thi (would return both contained and anything)
+... | grep [b-e] # matches anything that contains b, c, d, or e
+... | grep [3-6] # matches anything that contains 3, 4, 5, or 6
+... | grep [3-6u-w;] # matches 3, 4, 5, 6, u, v, w, or ;
+
+... | grep [^A-Z0-9] # Matches items that do NOT contain A-Z or 0-9 (This is case specific, and would match lowercase letters)
+
+... | grep A.. # matches anything that starts with A and any two characters afterwards
+```
+
 ## Updates
 To get updates, you only need to run:
 ``` bash 
