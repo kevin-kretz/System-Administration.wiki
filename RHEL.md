@@ -79,6 +79,27 @@ tar -xzvf {archive_name}.tar.gz # extract from gzip
 tar -xjvf {archive_name}.tar.bz2 # extract from bzip2
 ```
 
+### Create and edit text files
+``` bash
+vi {filename} # Opens a file to edit (creates a new file if it doesn't exist)
+
+# Once in vi, press i for insert mode and "standard" editting
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Updates
 To get updates, you only need to run:
 ``` bash 
