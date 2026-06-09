@@ -149,7 +149,11 @@ info {command} # opens info pages for the command
 
 ```
 
-
+## Manage software
+### Configure access to RPM repositories
+### Install and remove RPM software packages
+### Configure access to Flatpak repositories
+### Install and remove Flatpak software packages
 
 
 
