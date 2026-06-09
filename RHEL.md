@@ -110,7 +110,14 @@ mv {file_being_moved} {path/to/new_location}
 mv -r {directory_being_moved} {path/to/new_location} # copies directory and all contents inside it
 ```
 
+### Create hard and soft links
+``` bash
+# A hard link creates a direct replica pointer to the file’s underlying data block (inode) on the storage device
+# A soft link acts as a shortcut pointing to the file path of the original asset.
 
+ln {original_file} {hard_link}
+ln -s {original_file} {soft_link}
+```
 
 
 
