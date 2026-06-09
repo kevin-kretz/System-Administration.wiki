@@ -23,6 +23,19 @@ cat ls_output.txt | grep "example" # takes the output of cat ls_output.txt and s
 ... | grep A.. # matches anything that starts with A and any two characters afterwards
 ```
 
+### Access remote systems using SSH
+``` bash
+ssh {username}@{host}
+
+# Common flags
+
+ssh -p 22 {username}@{host} # Use a specific port on the remote host
+ssh -i ~/.ssh/id_rsa {username}@{host} # Use a specific identity file (private key)
+ssh -t {username}@{host} systemctl status httpd # runs the command in a pseudo-terminal and immediately logs out of the system.
+
+```
+
+
 ## Updates
 To get updates, you only need to run:
 ``` bash 
