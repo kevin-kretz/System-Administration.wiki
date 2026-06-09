@@ -30,11 +30,54 @@ ssh {username}@{host}
 # Common flags
 
 ssh -p 22 {username}@{host} # Use a specific port on the remote host
-ssh -i ~/.ssh/id_rsa {username}@{host} # Use a specific identity file (private key)
-ssh -t {username}@{host} systemctl status httpd # runs the command in a pseudo-terminal and immediately logs out of the system.
+ssh -t {username}@{host} {command} # runs the command in a pseudo-terminal and immediately logs out of the system.
 
+# Using private key
+
+chmod 600 {/path/to/private.key} # OpenSSH will completely block connections if your private key file is readable by other users on your system
+
+ssh -i {/path/to/private.key} {username}@{host} # Use a specific identity file (private key)
+
+# Instead of typing the path to your private key every time, you can map the key to a specific host in your local OpenSSH configuration file
+vi ~/.ssh/config
+
+# Add this block
+Host myserver
+    HostName remote_host_ip_or_domain
+    User username
+    IdentityFile ~/.ssh/private_key
+
+# Once saved you can simply use
+ssh {host}
 ```
 
+### Log in and switch users in multi-user targets
+``` bash
+su {username} # Switch users and keep environment variables
+su {username} # Switch users and load new user's environment variables (Recommended)
+su - # Switch to root user
+sudo -u {username} {command} # Run a single command as another user without logging out
+```
+
+### Archive, compress, unpack, and uncompress files using tar, gzip, and bzip2
+``` bash
+# -c = create
+# -x = extract
+# -v = verbose
+# -f = use archive file
+# -z = gzip (fast compression, is standard)
+# -j = bzip2 (better compression, takes longer)
+
+# Create files
+tar -cvf {archive_name}.tar {file_to_archive} # archive using tar
+tar -czvf {archive_name}.tar.gz {file_to_archive} # archive using gzip
+tar -cjvf {archive_name}.tar.bz2 {file_to_archive} # archive using bzip2
+
+# Extract files
+tar -xvf {archive_name}.tar # extract from tar
+tar -xzvf {archive_name}.tar.gz # extract from gzip
+tar -xjvf {archive_name}.tar.bz2 # extract from bzip2
+```
 
 ## Updates
 To get updates, you only need to run:
