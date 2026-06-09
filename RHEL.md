@@ -140,6 +140,14 @@ chmod o=x (other set-to execute only)
 chmod a=rwx (all set-to read, write, execute)
 ```
 
+### Locate, read, and use system documentation including man, info, and files in /usr/share/doc
+``` bash
+# Most command documents can be found in /usr/share/doc/*
+
+man {command} # opens the manual for the command
+info {command} # opens info pages for the command
+
+```
 
 
 
