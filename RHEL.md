@@ -81,6 +81,10 @@ tar -xjvf {archive_name}.tar.bz2 # extract from bzip2
 
 ### Create and edit text files
 ``` bash
+# Create files
+touch {filename}
+
+# Edit files
 vi {filename} # Opens a file to edit (creates a new file if it doesn't exist)
 
 # Once in vi, press i for insert mode and "standard" editting
