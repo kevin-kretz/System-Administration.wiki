@@ -119,7 +119,26 @@ ln {original_file} {hard_link}
 ln -s {original_file} {soft_link}
 ```
 
+### List, set, and change standard ugo/rwx permissions
+``` bash
+ls -l # Lists permissions
 
+#  changing permissions numerically
+chmod 640 {filename}
+# Add up the numbers below to set the permission between 0-7, then set in order of user, group, other
+# 4 - read (r)
+# 2 - write (w)
+# 1 - execute (x)
+
+# The permissions are set in the following order - User, Group, Other
+
+# Set permissions symbolically
+# Broken into 3 sections: who, action, what
+chmod u+r (user add read)
+chmod g-w (group remove write)
+chmod o=x (other set-to execute only)
+chmod a=rwx (all set-to read, write, execute)
+```
 
 
 
