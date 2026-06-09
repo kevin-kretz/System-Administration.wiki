@@ -79,17 +79,36 @@ tar -xzvf {archive_name}.tar.gz # extract from gzip
 tar -xjvf {archive_name}.tar.bz2 # extract from bzip2
 ```
 
-### Create and edit text files
+### Create, delete, edit, copy, and move files and directories
 ``` bash
 # Create files
 touch {filename}
 
 # Edit files
 vi {filename} # Opens a file to edit (creates a new file if it doesn't exist)
+# Once in vi, press i for insert mode and "standard" editing
+# To save, press ESC to return to command mode
+:wq
 
-# Once in vi, press i for insert mode and "standard" editting
+# Delete files
+rm {filename}
+
+# Create directory
+mkdir {directory_name}
+
+# Remove directory
+rmdir {directory_name} # If directory is empty
+rm -r {directory_name} # If directory has contents (will prompt for confirmation for each file)
+rm -rf {directory_name} # If directory has contents (doesn't prompt for confirmation)
+
+# Copy files
+cp {file_being_copied} {path/to/new_file}
+cp -r {directory_being_copied} {path/to/new_directory} # copies directory and all contents inside it
+
+# Move files
+mv {file_being_moved} {path/to/new_location}
+mv -r {directory_being_moved} {path/to/new_location} # copies directory and all contents inside it
 ```
-
 
 
 
