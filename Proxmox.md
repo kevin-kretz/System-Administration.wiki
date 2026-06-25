@@ -9,10 +9,13 @@ https://community-scripts.org/
 1. Disable "Subscription nag"
 1. Update & reboot
 
+# Containers
+Note: When in an enterprise environment with HA set up, you can't move containers between hosts, without shutting them down first. For this reason, it is suggested to run mission critical services on a VM in order to be able to transfer between hosts, without downtime.
+
 ## Container Templates
 1. Log into the PVE shell.
 1. Update the PVE Appliance Manager `pveam update`
 1. List available templates `pveam available`
 
-## Set up docker containers
+## Set up OCI (open container initiative) docker containers
 1. Install UMOCI tool `apt install umoci`
