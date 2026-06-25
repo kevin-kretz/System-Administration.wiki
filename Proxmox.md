@@ -11,7 +11,16 @@ https://community-scripts.org/
 
 ## XZ files
 1. Download the file using wget `wget {url}`
-2. Unzip the file `unxz {filename}`
+1. Unzip the file `unxz {filename}`
+1. Build VM, set CPU option to "host" delete all disks, and do NOT start after creation
+1. Attach downloaded drive `qm importdisk {VM id #} {filename} local-lvm`
+1. Open VM settings > Hardware then double click on "Unused disk"
+1. If SSD, enable "Discard"
+1. Click Add
+1. Open VM settings > Options then double click "Boot Order"
+1. Enable the disk just added and disable all other options
+1. Click "OK"
+1. Open VM settings > Options enable "Start at boot" option
 
 # Containers
 Note: When in an enterprise environment with HA set up, you can't move containers between hosts, without shutting them down first. For this reason, it is suggested to run mission critical services on a VM in order to be able to transfer between hosts, without downtime.
