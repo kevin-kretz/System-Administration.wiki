@@ -9,6 +9,10 @@ https://community-scripts.org/
 1. Disable "Subscription nag"
 1. Update & reboot
 
+## XZ files
+1. Download the file using wget `wget {url}`
+2. Unzip the file `unxz {filename}`
+
 # Containers
 Note: When in an enterprise environment with HA set up, you can't move containers between hosts, without shutting them down first. For this reason, it is suggested to run mission critical services on a VM in order to be able to transfer between hosts, without downtime.
 
