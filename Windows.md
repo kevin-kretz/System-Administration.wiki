@@ -126,6 +126,19 @@ Run a WSL Fedora container
 
 
 ## Troubleshooting
+### Unblock files that came from another computer
+Unblock a single file:
+
+`Unblock-File -Path C:\Users\Timmy\test.txt`
+
+Unblock an entire directory:
+
+`Get-ChildItem -Path C:\Users\Timmy\ | Unblock-File`
+
+Unblock an entire directory recursively:
+
+`Get-ChildItem -Path C:\Users\Timmy\ -Recurse | Unblock-File`
+
 ### Can't log into any local accounts on a server
 1. Mount Windows.iso to computer
 1. Repair Computer
